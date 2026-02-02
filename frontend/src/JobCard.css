@@ -1,0 +1,93 @@
+.card {
+  background: white;
+  border-radius: 20px; /* Match the rounded corners in the photo */
+  padding: 24px;
+  width: 320px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+  font-family: 'Arial', sans-serif;
+  position: relative;
+  border: 1px solid #f0f0f0;
+}
+
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.save-icon {
+  color: #888;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.company-info {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 5px 0;
+}
+
+.job-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #111;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tags span {
+  background: #f4f4f4;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  color: #555;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.salary {
+  font-weight: bold;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.location {
+  font-size: 0.75rem;
+  color: #999;
+  margin: 2px 0 0 0;
+}
+
+.apply-btn {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+

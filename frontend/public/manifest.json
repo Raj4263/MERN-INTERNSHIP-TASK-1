@@ -1,0 +1,10 @@
+{
+  "short_name": "JobBoard",
+  "name": "Professional Job Portal",
+  "description": "Find and save the latest job opportunities at top companies.",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}
